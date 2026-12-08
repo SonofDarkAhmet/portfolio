@@ -9,8 +9,8 @@ export const vitaeContext: string =
 export const heroName: string = "Raif Karaahmetoğlu";
 export const jobTitle: string = "SOFTWARE & CONTROL ENGINEER";
 
-export const resumeFileName: string = "Raif_Karaahmetoglu_Resume.pdf";
-export const resumeHref: string = "/Raif_Karaahmetoglu_Resume.pdf";
+export const resumeFileName: string = "Raif_Karaahmetoglu_Control_SW_Resume.pdf";
+export const resumeHref: string = "/Raif_Karaahmetoglu_Control_SW_Resume.pdf";
 
 export const heroCtaLabel: string = "Get in touch";
 export const resumeCtaLabel: string = "Résumé";
